@@ -1,6 +1,6 @@
 # 📊 Student Counts & Aggregations
 
-A Streamlit application for processing Excel files to generate student counts aggregated by customizable grouping columns. Built for Junior Achievement of South Florida's data processing needs.
+A Streamlit application for processing Excel files to generate aggregated counts by customizable grouping columns. Useful for any program or dataset that requires summarizing numeric values by category.
 
 ## Features
 

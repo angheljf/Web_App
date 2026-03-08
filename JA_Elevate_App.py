@@ -157,14 +157,14 @@ def convert_numeric_columns(df, excluded_cols, force_include, force_exclude):
 
 # Page configuration
 st.set_page_config(
-    page_title="CDP - Student Counts & Aggregations",
+    page_title="Student Counts & Aggregations",
     page_icon="📊",
     layout="wide"
 )
 
-st.title("📊 CDP - Student Counts & Aggregations")
+st.title("📊 Student Counts & Aggregations")
 st.markdown(
-    "Upload an Excel file to get student counts aggregated by Group By Column."
+    "Upload an Excel file to get numeric values aggregated by a selected grouping column."
 )
 
 # File uploader
